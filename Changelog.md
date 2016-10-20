@@ -1,9 +1,3 @@
-## 0.1: módulo de alertas por errores de backend
-
-### Add
-- Página con chart de alertas
-- Filtros de búsqueda por usuarios, rango de fechas y módulos
-
 ## 0.2: se agrega dashboard con estadísticas de alertas
 
 ### Add
@@ -23,3 +17,9 @@
 
 ### Fixed
 - Filtro de rango de fecha no tiene en cuenta los feriados.
+
+## 0.1: módulo de alertas por errores de backend
+
+### Add
+- Página con chart de alertas
+- Filtros de búsqueda por usuarios, rango de fechas y módulos
