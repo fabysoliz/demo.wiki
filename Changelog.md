@@ -18,7 +18,7 @@
 #### Fixed
 - Filtro de rango de fecha no tiene en cuenta los feriados.
 
-##**0.1**  - Módulo de alertas para errores en el backend - 2016-11-20
+##**0.1**  - Módulo de alertas para errores de backend - 2016-11-20
 
 #### Add
 - Página con chart de alertas
