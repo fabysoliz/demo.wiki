@@ -1,4 +1,4 @@
-##**0.2**  - Se agrega dashboard con estadísticas de alertas -  2016-12-10
+##0.2 - Dashboard con estadísticas de alertas -  2016-12-10
 
 #### Add
 - Dashboard de alertas
