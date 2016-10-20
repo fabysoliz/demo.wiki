@@ -1,4 +1,4 @@
-## 0.2: se agrega dashboard con estadísticas de alertas
+##**0.2**  - Se agrega dashboard con estadísticas de alertas -  2016-12-10
 
 #### Add
 - Dashboard de alertas
@@ -18,7 +18,7 @@
 #### Fixed
 - Filtro de rango de fecha no tiene en cuenta los feriados.
 
-## 0.1: módulo de alertas por errores de backend
+##**0.1**  - Módulo de alertas por errores de backend - 2016-11-20
 
 #### Add
 - Página con chart de alertas
