@@ -10,4 +10,8 @@ _Cabe aclarar que github tiene una sección para documentar los release pero gen
 
 
 
-## Cómo
+# Markdown (cómo ponerle style a tu texto)
+
+- [Guía rápida de Markdown](https://guides.github.com/features/mastering-markdown/)
+- [Emoji con Markdown](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
+- [Markdown con sublime Text](https://github.com/revolunet/sublimetext-markdown-preview)
