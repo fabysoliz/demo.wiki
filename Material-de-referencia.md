@@ -20,7 +20,7 @@ _Cabe aclarar que github tiene una sección para documentar los release pero gen
   7. Use the body to explain what and why vs. how
 - [Cómo cambiar el estado de tus issues desde un commit message?](https://help.github.com/articles/closing-issues-via-commit-messages/)
 - [Cómo cambiar un commit message? (ammend)](https://help.github.com/articles/changing-a-commit-message/)
-- Commit Message utilizando linea de comando
+- Commit Message utilizando una terminal
   - Para commitear un mensaje sin body: git commit -m "mensaje ....."
   - Para commitear un mensaje con body
       1. setear un editor por default: git config --global core.editor "nano"
