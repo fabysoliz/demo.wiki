@@ -1,6 +1,3 @@
-Welcome to the demo wiki!
-
-
 # CHANGELOG
 
 Dentro del repositorio existe un archivo CHANGELOG.md que documenta las versiones del proyecto con una pequeña descripción y ordenadas en forma descendente. 
