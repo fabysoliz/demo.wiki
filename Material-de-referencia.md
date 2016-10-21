@@ -27,7 +27,7 @@ _Cabe aclarar que github tiene una sección para documentar los release pero gen
       2. git commit
 
 
-# Markdown (cómo ponerle style a tu texto)
+# Markdown
 
 - [Guía rápida de Markdown](https://guides.github.com/features/mastering-markdown/)
 - [Emoji con Markdown](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
