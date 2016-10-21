@@ -5,7 +5,7 @@ Welcome to the demo wiki!
 
 Dentro del repositorio existe un archivo CHANGELOG.md que documenta las versiones del proyecto con una pequeña descripción y ordenadas en forma descendente. 
 
-_Cabe aclarar que github tiene una sección para documentar los release pero genera las notas automaticamente a partir de cada tag que existe en el repositorio y un tag en nuestros proyecto, no es necesariamente un release. Además, estas notas no podrán ser migradas a otro repositorio (si lo quisieramos) porque no se encuentran dentro de nuestro control archivos. _
+_Cabe aclarar que github tiene una sección para documentar los release pero genera las notas automaticamente a partir de cada tag que existe en el repositorio y un tag en nuestros proyecto, no es necesariamente un release. Además, estas notas no podrán ser migradas a otro repositorio (si lo quisieramos) porque no se encuentran dentro de nuestro control archivos._
 
 - [Nomenclatura para nombre de versiones X.Y.Z-[0-9A-Za-z-]](http://semver.org/)
 
