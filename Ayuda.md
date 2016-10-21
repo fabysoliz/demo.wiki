@@ -25,7 +25,7 @@ _Cabe aclarar que github tiene una sección para documentar los release pero gen
 - Commit Message utilizando linea de comando
   - Para commitear un mensaje sin body: git commit -m "mensaje ....."
   - Para commitear un mensaje con body
-      1. setear un editor por default (esto se hace una una sola vez: git config --global core.editor "nano"
+      1. setear un editor por default: git config --global core.editor "nano"
       2. git commit
 
 
