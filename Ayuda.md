@@ -6,7 +6,7 @@ _Cabe aclarar que github tiene una sección para documentar los release pero gen
 
 [CHANGELOG.md de ejemplo](www.google.com)
 
-### Ayuda de Referencia
+#### Material de referencia
 - [Nomenclatura para nombre de versiones X.Y.Z-[0-9A-Za-z-]](http://semver.org/)
 - [Formato del CHANGELOG](http://keepachangelog.com/en/0.3.0/) (agrupar los cambios por Added, Changed, Deprecated,Removed, Fixed y Security)
 
